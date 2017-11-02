@@ -1,4 +1,5 @@
-## Frequently posted issues
+# Do NOT post issues like these:
+
 **I cannot compile or link the project \<insert compiler or linker error\>**  
 Try a released version, master branch is where development happens. If you still have issues then you need to check your end very thoroughly before posting this issue. You are not the only one using µWS and it is probably not this broken.
 
@@ -13,3 +14,11 @@ Things like EventEmitters differ in behavior between the two projects. Other dif
 
 **Compilation of µWebSockets has failed and there is no pre-compiled binary available for your system**  
 This error message is more accurate than you might think. Install a C++11 compiler or update your distribution. You can also dig in uws.js yourself for more information before posting this issue.
+
+**I cannot get the project to work with \<insert something that is not even supported>\**
+The front-page clearly states what this project is and where it is supposed to work. Still people often ignore this information and simply assume that platform X should work, and when it doesn't then apparently this is my problem to solve.
+
+* Electron is not Node.js, do not assume any Node.js project will work as an Electron project!
+* Yarn is not NPM, do not assume any NPM project will work as a Yarn project!
+* FreeBSD is not Linux, do not assume that FreeBSD will work just because of Linux is supported!
+* Webpack & Babel & NEXE & whatever else black magic is not my problem! If you chose to break the library by transpiling it to Visual Basic Script and back to Fortran, then it is no longer the original project I released and tested. It is not my problem if you go and break it like this! Fix your problem!
