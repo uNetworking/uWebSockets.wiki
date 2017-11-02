@@ -22,3 +22,7 @@ The front-page clearly states what this project is and where it is supposed to w
 * Yarn is not NPM, do not assume any NPM project will work as a Yarn project!
 * FreeBSD is not Linux, do not assume that FreeBSD will work just because of Linux is supported!
 * Webpack & Babel & NEXE & whatever else black magic is not my problem! If you chose to break the library by transpiling it to Visual Basic Script and back to Fortran, then it is no longer the original project I released and tested. It is not my problem if you go and break it like this! Fix your problem!
+
+**I don't understand the version scheme**
+0.14.x = version of native µWS
+8.14.x = version 8 of Node.js combined with version 0.14.x of µWS
