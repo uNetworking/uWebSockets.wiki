@@ -15,7 +15,7 @@ Things like EventEmitters differ in behavior between the two projects. Other dif
 **Compilation of µWebSockets has failed and there is no pre-compiled binary available for your system**  
 This error message is more accurate than you might think. Install a C++11 compiler or update your distribution. You can also dig in uws.js yourself for more information before posting this issue.
 
-**I cannot get the project to work with \<insert something that is not even supported>\**
+**I cannot get the project to work with \<insert something that is not even supported\>**
 The front-page clearly states what this project is and where it is supposed to work. Still people often ignore this information and simply assume that platform X should work, and when it doesn't then apparently this is my problem to solve.
 
 * Electron is not Node.js, do not assume any Node.js project will work as an Electron project!
