@@ -3,8 +3,6 @@
 **Open the issue tracker so that I can post my compiler errors**  
 The GitHub issue tracker was closed in November 2017 because of the endless, daily stream of duplicates and invalid issue reports of how the library "does not compile or work at all". As of September 25th, the library is known to compile on Windows, Linux and OS X. It is also known to be used by millions of end users all over the internet. **You** and **your** compiler errors are not at the center of the universe.
 
-The GitHub issue tracker will eventually be replaced by a bug reporting system that penalizes posters in order to tackle the endless stream of ignorant postings & spam. I'm considering setting up a physical post box where people can send me physical mails which I can then put up on a physical list of issues. It is clear that I need to involve money penalties in this.
-
 **I cannot compile or link the project \<insert compiler or linker error\>**  
 Try a released version, master branch is where development happens. If you still have issues then you need to check your end very thoroughly before posting this issue. You are not the only one using µWS and it is probably not this broken.
 
