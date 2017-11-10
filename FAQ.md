@@ -1,5 +1,8 @@
 # Do NOT post issues like these:
 
+**There is no documentation whatsoever**  
+While there is no written document or tutorial, most basic operations like accepting connections, getting messages, sending messages and closing a connection is either obvious or shown in the tests. There are **many** tests in this repo, you can look at them. Then we have some very detailed comments in the sources of most important function calls. If you want an overview you can easily run Doxygen on the repo and you will get almost more info than you will ever need. Stop complaining and do some digging on your own, or PR me some docs yourself. The issue tracker is not for posting questions after being stuck for less than 4 seconds.
+
 **Open the issue tracker so that I can post my compiler errors**  
 The GitHub issue tracker was closed in November 2017 because of the endless, daily stream of duplicates and invalid issue reports of how the library "does not compile or work at all". As of September 25th, the library is known to compile on Windows, Linux and OS X. It is also known to be used by millions of end users all over the internet. **You** and **your** compiler errors are not at the center of the universe.
 
