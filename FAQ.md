@@ -1,3 +1,6 @@
+# Do NOT use the PR tracker as an issue tracker
+Currently I do not accept any issue reports of any kind whatsoever. I do not provide personal support. I do accept PRs that fix issues however. Do not use the PR tracker as a chat. I disabled the issue tracker for a reason. I will permanently ban any misuse of the PR tracker.
+
 # Do NOT post issues like these:
 
 **There is no documentation whatsoever**  
