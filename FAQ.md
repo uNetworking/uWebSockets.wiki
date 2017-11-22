@@ -25,8 +25,8 @@ I know, this is by design. Things like NAN would render this project a million t
 **Feature X is not 100% identical to feature X of `ws`**  
 Things like EventEmitters differ in behavior between the two projects. Other differences are listed on the main README. This is by design.
 
-**Compilation of µWebSockets has failed and there is no pre-compiled binary available for your system**  
-This error message is more accurate than you might think. Install a C++11 compiler or update your distribution. You can also dig in uws.js yourself for more information before posting this issue.
+**Compilation of µWebSockets has failed and there is no pre-compiled binary available for your system. Please install a supported C++11 compiler and reinstall the module 'uws'.**  
+This error message is more accurate than you might think. Install a C++11 compiler or update your distribution. You can also dig in uws.js yourself for more information before posting this issue. New versions of Node.js will always mean a small delay until a new version of uws is published with pre-compiled binaries.
 
 **I cannot get the project to work with \<insert something that is not even supported\>**  
 The front-page clearly states what this project is and where it is supposed to work. Still people often ignore this information and simply assume that platform X should work, and when it doesn't then apparently this is my problem to solve.
