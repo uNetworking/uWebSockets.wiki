@@ -42,6 +42,3 @@ The front-page clearly states what this project is and where it is supposed to w
 
 **Did you mean this, or was this a mistake?**  
 I often get people asking if I made a mistake by writing something on the front page, or linking to some video or doing something that is maybe a little weird. Yes, I know what I'm doing and I do not need people to point this out. Obviously spelling mistakes are mistakes but complete texts are not just "mistakenly put there". If you can read it, then I wanted you to read it.
-
-**You are a cunt and I hate your guts!**  
-Yes, thank you I know. Best wishes :heart: 
