@@ -1,6 +1,8 @@
 ### Abstract
 µWS is a single threaded C++ library for implementing memory and time efficient WebSocket servers.
 
+*Check out tests/main.cpp source file for tons of "examples" and do check out the Gitter chat room.*
+
 #### template bool isServer
 Most parts of the library are split down the middle. You either operate on uWS::CLIENT or uWS::SERVER resources. Groups, WebSockets and HttpSockets are split into client/server templated parts.
 
