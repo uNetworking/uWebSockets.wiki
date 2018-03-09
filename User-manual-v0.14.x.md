@@ -11,6 +11,11 @@ The library comes with some threading abilities and some thread-safe functions. 
 
 Basically scale it as Node.js, but instead of per-process you can do it per-thread if you want to.
 
+#### A word on memory
+Data is given zero-copy to callback handlers and gets invalidated on return. This means you need to copy it and save it for later if you do not consume it before return. Memory is given as `char *` with an accompanying `size_t` length. This means you cannot assume a C-string but instead need to take the length into account (this should be obvious since data can contain null chars as part of the actual message).
+
+Send is currently not zero-copy but will (as needed) perform a copy of passed data. There might be work done to allow zero-copy sends in the future.
+
 ### Loop
 The Loop is an event-loop blocking exactly one thread and drives the server by calling registered callbacks when their respective events occur. Callbacks are always executed on the same thread as where their event-loop runs. In other words, it behaves like any event-loop ever existed.
 
@@ -28,8 +33,8 @@ The `uWS::Group` is a group of sockets and a set of shared event handlers. A soc
 
 A socket can transfer between different Groups at run-time and will thus change behavior. There are broadcasting helper functions for Groups, but again, these are not intended for pub/sub and are not even particularly efficient.
 
------ below this line things are crap
-
 ### WebSocket
+todo
 
 ### Multithreading
+todo
