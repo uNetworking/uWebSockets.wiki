@@ -1,5 +1,3 @@
-## µWebSockets 0.14.x C++ manual
-
 ### Abstract
 µWS is a single threaded C++ library for implementing memory and time efficient WebSocket servers.
 
