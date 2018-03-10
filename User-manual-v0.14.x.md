@@ -33,8 +33,27 @@ The `uWS::Group` is a group of sockets and a set of shared event handlers. A soc
 
 A socket can transfer between different Groups at run-time and will thus change behavior. There are broadcasting helper functions for Groups, but again, these are not intended for pub/sub and are not even particularly efficient.
 
+### Setting callback handlers
+With a Group (or Hub) you simply attach a lambda or function like so:
+
+```
+Hub h;
+h.onMessage([](/*arguments*/) {
+/*behavior*/
+});
+```
+
+This is the same design all handlers are set. Different handlers exists such as onMessage, onConnection, onDisconnection, onHttpRequest, onHttpData, and more. Check out headers.
+
 ### WebSocket
-todo
+The WebSocket class represents a connection between browser and server. Main functionalities include `send`, `close`, `terminate`, etc. There are more lower level features available if you dig into the code (with detailed comments), such as "frame-once, send many" `prepareMessage`, `sendPrepared`, `finalizeMessage` functions. These three represent prepare, emit, destroy of messages you might want to send to multiple recipients such as in a broadcast. But in most cases you should be just fine with send & close functions.
+
+Sending a message involves specifying a buffer, its length and what message type to send. Memory is given as a copy to send, so you can destroy your buffer at any time. The WebSocket protocol has mainly two message types: OpCode::Binary and OpCode::TEXT. Both are "binary" for a C++ programmer, but in the browser and in other JavaScript environments these different opCodes decide whether the message ends up an ArrayBuffer (or Blob) or String client side.
+
+If you care, make sure to dig into the code to learn more.
+
+### HttpSocket & HttpResponse
+
 
 ### Multithreading
 todo
