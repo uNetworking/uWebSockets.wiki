@@ -72,7 +72,9 @@ Sending a message involves specifying a buffer, its length and what message type
 If you care, make sure to dig into the code to learn more.
 
 ### HttpSocket & HttpResponse
+Since v0.13 the lib has had basic support for HTTP 1.1 serving. This support *works* but should not be relied on for more than very basic use cases. It does work however sending large amounts of data is not properly optimized. You'll have to figure out how to use it yourself.
 
+Note: if v0.15 ever happens HTTP will be a major focus.
 
 ### Multithreading
 todo
