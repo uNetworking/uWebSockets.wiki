@@ -16,7 +16,7 @@ Data is given zero-copy to callback handlers and gets invalidated on return. Thi
 
 Send is currently not zero-copy but will (as needed) perform a copy of passed data. There might be work done to allow zero-copy sends in the future.
 
-#### Connection & Disconnection balance and user data
+#### Connection & disconnection balance and user data
 A common **mistake** is to attach user data using a map like so:
 
 ```
@@ -29,7 +29,9 @@ socketToUserData[mySocket] = myData;
 ... = socketToUserData[mySocket];
 ```
 
-Instead of doing this, make use of the WebSocket::setUserData(void *) and WebSocket::getUserData() functions instead. The library guarantees a balance between connection and disconnection events. Attach you user data at connection events, free that data on disconnection event. A given pointer to a WebSocket is valid from connection event until-and-including disconnection event. This means you can (and should) rely heavily on these two events (see them as constructor and destructor).
+Instead of doing this, make use of the WebSocket::setUserData(void *) and WebSocket::getUserData() functions instead. The library guarantees a balance between connection and disconnection events. Attach your user data at connection event & free it on disconnection event.
+
+A given pointer to a WebSocket is valid from connection event until-and-including disconnection event. This means you can (and should) rely heavily on these two events (see them as constructor and destructor).
 
 I'm talking about the onConnection and onDisconnection pair of events.
 
