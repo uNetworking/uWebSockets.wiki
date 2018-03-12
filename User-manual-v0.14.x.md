@@ -46,7 +46,17 @@ The library is built in three layers: event-loop <-> networking <-> application.
 Remember threading is an exception and often misused to try and escape the event-loop. Instead make sure to integrate the event-loop into your project and embrace it rather than work around it with awkward and inefficient threading. Use timers, delegates ("asyncs") and other assets to integrate your application logic into the eventing design.
 
 ## uS::Async
-todo
+By default this library is single threaded and not thread safe. Some functions **can** be configured to be thread safe (see below) but (you) do not assume anything unless you clearly understand and configured things this way.
+
+Assume everything is thread unsafe. This works well for most applications which follow the evented design of one Hub (and everything that spawns from that Hub such as WebSockets) per one thread. You cannot, for instance, send a message using a WebSocket spawned by a Hub on thread A, from thread B.
+
+This is where Async's come in. Delegates, posts, asyncs -> they all have sweet names but do the same thing. The idea is to post a signal from thread B to the Hub of thread A by triggering an Async. They are simply thread safe signals you can use to achieve thread safety of functionalities which are not thread safe on their own.
+
+If you wish to send a message using a WebSocket that belogs to thread A, from thread B then the flow becomes like so:
+
+* Thread A creates an Async and assignes a **callback** to it. This is thread unsafe and is done once per app and per thread. It is done long prior to ever needing the Async.
+* Thread B pushes the message to some shared thread safe queue then triggers the Async. Triggering an async is always thread safe.
+* Thread A will receive this thread safe triggering and execute the callback registered before. In this callback you pop from the threadsafe queue and **now** you can execute that thread unsafe function since you now are on the correct thread for doing so.
 
 ## uWS::Hub
 The Hub is a shared resource blob, local to one tread and not thread-safe. It holds the event-loop, shared buffers and other shared resources.
